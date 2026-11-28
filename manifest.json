@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Kirei Tab - Your Anime NewTab",
+  "description": "Elegant HD new tab with your anime backgrounds, search, clock and quick links.",
+  "version": "1.3.4",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "permissions": [
+    "storage",
+    "geolocation"
+  ],
+  "host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://api.bigdatacloud.net/*",
+    "https://animechan.xyz/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {},
+  "options_page": "options.html",
+  "web_accessible_resources": [{
+    "resources": [
+      "images/*",
+      "icons/*",
+      "styles.css",
+      "db.js",
+      "newtab.js",
+      "options.js",
+      "service-worker.js"
+    ],
+    "matches": ["<all_urls>"]
+  }]
+}
