@@ -30,10 +30,7 @@ KireiTab is designed for speed, style, and personalization.
 | | **Fast Search Focus** | Hit the **`/` key** anywhere on the page to instantly focus the search bar. |
 | | **Private & Local Storage** | All settings, quick links, and custom images are stored locally in your browser's IndexedDB and Chrome storage, ensuring full privacy and speed.. |
 
-<img width="1366" height="768" alt="Screenshot (33)" src="https://github.com/user-attachments/assets/c4d86529-af7f-481c-9823-f6a94abcc4b2" />
-
-
-
+<img width="1366" height="637" alt="image" src="https://github.com/user-attachments/assets/4b8c0656-8136-4820-930b-27bfa876bfe2" />
 
 
 ## 🚀 Installation
