@@ -794,3 +794,43 @@ input:checked + .switch-slider::before { transform: translateX(16px); }
 
 /* Icons ko pure white bana do (kisi bhi color ka icon ho) */
 .icon-img { filter: brightness(0) invert(1) opacity(0.9); }
+
+/* ===== Bigger Search & Bottom Bar ===== */
+
+.search-form {
+    max-width: 600px;
+    padding: 13px 18px;
+    gap: 12px;
+    border-radius: 10px;
+}
+
+.search-icon { font-size: 18px; }
+
+.search-input { font-size: 16px; }
+
+.bottom-bar {
+    bottom: 26px;
+    left: 26px;
+    gap: 6px;
+}
+
+.bottom-link {
+    font-size: 14px;
+    padding: 9px 14px;
+    gap: 8px;
+    border-radius: 8px;
+}
+
+.icon-img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Mobile par sizes balanced rahen */
+@media (max-width: 768px) {
+    .search-form { max-width: 92%; padding: 12px 16px; }
+    .search-input { font-size: 15px; }
+    .bottom-bar { bottom: 18px; left: 18px; gap: 4px; }
+    .bottom-link { font-size: 13px; padding: 8px 12px; }
+    .icon-img { width: 18px; height: 18px; }
+}
